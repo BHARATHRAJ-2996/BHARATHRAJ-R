@@ -1,0 +1,8 @@
+{
+  "name": "SignSpeak AI",
+  "description": "An assistive communication tool that translates hand gestures into spoken speech using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
